@@ -1,0 +1,107 @@
+ body {
+    font-family: Arial, sans-serif;
+    background: #63b4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+  }
+ 
+  .card {
+    background: white;
+    width: 500px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+ 
+  h1 {
+    color: #e91e63;
+    font-size: 28px;
+    margin-bottom: 5px;
+  }
+ 
+  /* Recipient's name, already filled in */
+  h2 {
+    color: #555;
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0 0 10px;
+  }
+ 
+  /* ---- Photo of the birthday person ---- */
+  .photo-box {
+    width: 300px;
+    height: 300px;
+    margin: 15px auto;
+    border: 3px solid #e91e63;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fafafa;
+  }
+ 
+  .photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+ 
+  textarea {
+    width: 100%;
+    height: 100px;
+    margin-top: 10px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    resize: none;
+    box-sizing: border-box;
+  }
+ 
+  /* ---- Music button ---- */
+  .music-btn {
+    margin-top: 12px;
+    padding: 8px 16px;
+    background: #e91e63;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+ 
+  .music-btn:hover {
+    background: #c2185b;
+  }
+ 
+  /* ---- Floating balloons in background ---- */
+  .balloon {
+    position: fixed;
+    bottom: -100px;
+    width: 40px;
+    height: 50px;
+    border-radius: 50%;
+    animation: floatUp 8s linear infinite;
+    z-index: 1;
+  }
+ 
+  .balloon::after {
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    width: 1px;
+    height: 20px;
+    background: #999;
+  }
+ 
+  @keyframes floatUp {
+    0%   { transform: translateY(0) translateX(0); opacity: 1; }
+    100% { transform: translateY(-110vh) translateX(20px); opacity: 0.9; }
+  }
